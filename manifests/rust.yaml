@@ -19,7 +19,7 @@ spec:
         - name: MONGODB_URI
           value: "mongodb://admin:secret@mongo-db:27017"
         - name: REDIS_URI
-          value: "redis://rust-depl"
+          value: "redis://my-redis"
         - name: ENABLE_WRITING_HANDLERS
           value: "false"
         - name: RUST_LOG
