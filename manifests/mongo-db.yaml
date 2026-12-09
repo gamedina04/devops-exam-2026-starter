@@ -12,7 +12,7 @@ spec:
   storageClassName: manual
   # A local volume exists on one node only.
   local:
-    path: /init.json
+    path: ./init.json
   # The node that has this volume.
   nodeAffinity:
     required:
